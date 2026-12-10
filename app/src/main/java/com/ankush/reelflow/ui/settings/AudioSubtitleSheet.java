@@ -86,7 +86,7 @@ public class AudioSubtitleSheet {
             TextView noMulti = new TextView(context);
             noMulti.setText("Single audio stream in current file (or select track once playing).");
             noMulti.setTextColor(Color.parseColor("#94A3B8"));
-            noMulti.setTextSize(12sp);
+            noMulti.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
             root.addView(noMulti);
         }
 
